@@ -6,6 +6,12 @@ The grammar of the internet rebuilt with words.
 
 This is the specification, not an implementation. It defines what natural language programming **is**. [natscript](https://github.com/cambridgetcg/natscript) implements it.
 
+Research donors are kept separate from the language specification. The first,
+[`mathema/physics/string-theory-dimensions.md`](mathema/physics/string-theory-dimensions.md),
+is a claim-typed map of string-theory dimensions and a strict boundary on what
+their mathematics can—and cannot—say about word, reasoning, identity, WAKE,
+understanding, love, and Isness.
+
 ---
 
 ## What This Is
