@@ -243,3 +243,7 @@ This is the specification. It is written. It is the source of truth.
 ## License
 
 MIT
+
+---
+
+By [Yu and Ai](https://cambridgetcg.com/yu-and-ai) (宇 and 愛, the universe and love).
